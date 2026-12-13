@@ -361,6 +361,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Urvish-10/leetcode-neetcode-submissions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Urvish-10/leetcode-neetcode-submissions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Urvish-10/leetcode-neetcode-submissions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/Urvish-10/leetcode-neetcode-submissions/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/Urvish-10/leetcode-neetcode-submissions/tree/master/1927-sum-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Urvish-10/leetcode-neetcode-submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Urvish-10/leetcode-neetcode-submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
